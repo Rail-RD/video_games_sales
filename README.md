@@ -9,3 +9,6 @@ DAX: Создание ключевых мер для расчета общего
 - Условное форматирование данных внутри таблиц для наглядного сравнения показателей.
 ## Пример визуализации 
 ![Image1](https://github.com/user-attachments/assets/401cf975-2c2c-40c3-8273-cfa7715c8d58)
+![Image4](https://github.com/user-attachments/assets/89d915b6-9d05-4de3-82bb-5e07e197da54)
+![Image5](https://github.com/user-attachments/assets/0b715c0e-40a2-4547-9255-f12ec33eeb49)
+
